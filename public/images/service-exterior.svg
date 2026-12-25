@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#101010"/>
+  <rect x="0" y="540" width="1200" height="260" fill="#090909"/>
+  <rect x="140" y="100" width="5" height="320" fill="#FFFFFF" opacity="0.25"/>
+  <rect x="200" y="100" width="5" height="320" fill="#FFFFFF" opacity="0.14"/>
+  <path d="M220 510 C320 430 480 390 660 395 C810 400 940 445 1010 510" stroke="#555" stroke-width="2"/>
+  <path d="M280 485 C460 445 740 445 940 485" stroke="#FFF" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="600" y="690" text-anchor="middle" fill="#6E6E6E" font-family="system-ui, sans-serif" font-size="14" letter-spacing="4">EXTERIOR DETAILING · STUDIO PHOTO</text>
+</svg>

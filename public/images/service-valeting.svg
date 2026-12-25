@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#0F0F0F"/>
+  <rect x="300" y="80" width="600" height="8" rx="4" fill="#FFFFFF" opacity="0.28"/>
+  <path d="M200 500 C300 410 470 370 670 378 C830 385 950 430 1020 500" stroke="#4D4D4D" stroke-width="2"/>
+  <path d="M240 495 C430 455 770 455 980 495" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.8"/>
+  <text x="600" y="690" text-anchor="middle" fill="#6E6E6E" font-family="system-ui, sans-serif" font-size="14" letter-spacing="4">ADVANCED VALETING · STUDIO PHOTO</text>
+</svg>

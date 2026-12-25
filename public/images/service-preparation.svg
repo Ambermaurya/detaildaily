@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#0E0E0E"/>
+  <rect x="260" y="90" width="680" height="6" rx="3" fill="#FFFFFF" opacity="0.32"/>
+  <path d="M220 515 C320 435 500 398 680 405 C830 412 940 455 1010 515" stroke="#525252" stroke-width="2"/>
+  <text x="600" y="690" text-anchor="middle" fill="#6E6E6E" font-family="system-ui, sans-serif" font-size="14" letter-spacing="4">VEHICLE PREPARATION · STUDIO PHOTO</text>
+</svg>

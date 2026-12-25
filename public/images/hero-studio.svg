@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090909"/>
+      <stop offset="55%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="600" y1="640" x2="600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141414" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="55%" cy="58%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#spot)"/>
+  <!-- Studio LED light bars matching dark detailing bay -->
+  <rect x="170" y="130" width="6" height="430" rx="3" fill="url(#led)"/>
+  <rect x="255" y="130" width="6" height="430" rx="3" fill="url(#led)"/>
+  <rect x="340" y="130" width="6" height="430" rx="3" fill="url(#led)"/>
+  <rect x="850" y="150" width="6" height="400" rx="3" fill="url(#led)" opacity="0.6"/>
+  <rect x="935" y="150" width="6" height="400" rx="3" fill="url(#led)" opacity="0.45"/>
+  <!-- Overhead studio softbox -->
+  <rect x="340" y="90" width="520" height="10" rx="5" fill="#FFFFFF" opacity="0.35"/>
+  <!-- Glossy studio floor -->
+  <rect x="0" y="650" width="1200" height="350" fill="url(#floor)"/>
+  <line x1="0" y1="650" x2="1200" y2="650" stroke="#2A2A2A" stroke-width="1"/>
+  <!-- Sleek performance coupe silhouette -->
+  <path d="M180 625 C215 620 250 570 345 538 L475 478 C545 452 660 448 755 472 L895 524 C968 538 1020 568 1035 612 L1035 642 C1000 650 960 652 930 650 C925 604 888 572 842 572 C796 572 760 604 755 650 L438 650 C432 604 396 572 350 572 C304 572 268 604 262 650 L185 645 Z" fill="#101010" stroke="#3A3A3A" stroke-width="2"/>
+  <!-- Windowline highlight -->
+  <path d="M486 492 C550 468 652 466 742 486 L838 525 L430 528 Z" fill="#181818" stroke="#4D4D4D" stroke-width="1.5"/>
+  <!-- Specular bodywork contour -->
+  <path d="M295 568 C450 546 720 544 960 566" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2"/>
+  <!-- Wheels -->
+  <circle cx="350" cy="648" r="64" fill="#0B0B0B" stroke="#444444" stroke-width="3"/>
+  <circle cx="350" cy="648" r="38" fill="#141414" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="842" cy="648" r="64" fill="#0B0B0B" stroke="#444444" stroke-width="3"/>
+  <circle cx="842" cy="648" r="38" fill="#141414" stroke="#666666" stroke-width="1.5"/>
+  <!-- Floor reflections -->
+  <ellipse cx="605" cy="700" rx="430" ry="26" fill="#FFFFFF" opacity="0.04"/>
+  <text x="600" y="920" text-anchor="middle" fill="#666666" font-family="system-ui, sans-serif" font-size="14" letter-spacing="4">DETAILDAILY STUDIO · REPLACE WITH HERO PHOTO</text>
+</svg>

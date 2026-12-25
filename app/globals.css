@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --dd-bg-primary: #080808;
+  --dd-bg-secondary: #111111;
+  --dd-bg-card: #191919;
+  --dd-bg-elevated: #202020;
+  --dd-text-primary: #ffffff;
+  --dd-text-secondary: #a6a6a6;
+  --dd-border: #2a2a2a;
+  --dd-accent: #d5d5d5;
+  --dd-btn-bg: #ffffff;
+  --dd-btn-text: #080808;
+}
+
+@theme inline {
+  --color-background: var(--dd-bg-primary);
+  --color-foreground: var(--dd-text-primary);
+  --color-surface: var(--dd-bg-secondary);
+  --color-card: var(--dd-bg-card);
+  --color-elevated: var(--dd-bg-elevated);
+  --color-muted: var(--dd-text-secondary);
+  --color-border: var(--dd-border);
+  --color-accent: var(--dd-accent);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-script), cursive;
+}
+
+html {
+  background-color: var(--dd-bg-primary);
+  color: var(--dd-text-primary);
+}
+
+body {
+  background-color: var(--dd-bg-primary);
+  color: var(--dd-text-primary);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background-color: #ffffff;
+  color: #080808;
+}
+
+/* Studio editorial hairline grid subtle texture */
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@keyframes dd-hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.dd-hero-enter {
+  animation: dd-hero-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f3f;
+}
+
+/* Hide horizontal scrollbar on custom carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

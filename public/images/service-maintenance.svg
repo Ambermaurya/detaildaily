@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#101010"/>
+  <rect x="960" y="110" width="5" height="320" fill="#FFFFFF" opacity="0.26"/>
+  <rect x="1020" y="110" width="5" height="320" fill="#FFFFFF" opacity="0.16"/>
+  <path d="M210 510 C310 425 480 395 660 400 C815 405 935 450 1005 510" stroke="#4A4A4A" stroke-width="2"/>
+  <text x="600" y="690" text-anchor="middle" fill="#6E6E6E" font-family="system-ui, sans-serif" font-size="14" letter-spacing="4">MAINTENANCE DETAILING · STUDIO PHOTO</text>
+</svg>

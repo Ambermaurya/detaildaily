@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" fill="none">
+  <rect width="1000" height="700" fill="#101010"/>
+  <path d="M160 455 C235 370 400 335 585 340 C735 345 830 390 880 455" stroke="#4A4A4A" stroke-width="2"/>
+  <circle cx="305" cy="455" r="46" fill="#0B0B0B" stroke="#444" stroke-width="2.5"/>
+  <circle cx="715" cy="455" r="46" fill="#0B0B0B" stroke="#444" stroke-width="2.5"/>
+  <text x="500" y="610" text-anchor="middle" fill="#6E6E6E" font-family="system-ui, sans-serif" font-size="13" letter-spacing="3.5">PROJECT 03 · REPLACE WITH DETAILDAILY PHOTO</text>
+</svg>
